@@ -1,1 +1,1 @@
-[how to use 'base.src.main.java.j40p.tabform.impl.FileParser'](howto_Strutured_txt FileParser.md)
+[how to use 'base.src.main.java.j40p.tabform.impl.FileParser'](../howto_Strutured_txt-FileParser.md)
