@@ -28,5 +28,5 @@
             /PersonID x1677u
         /description
             this person is a fake person which serve the sole purpose of demostrating the file format.
-                /color red   <---- txt data line can have  'element data line' as child element.
+                /color red   <---- txt data line can have  'element data line' as child element. 
 
