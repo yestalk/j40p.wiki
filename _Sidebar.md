@@ -1,1 +1,1 @@
-[##How to save efforts by half when composing/editing XML data file?](Strutured_txt_FileParser)
+##[How to save efforts by half when composing/editing XML data file?](Strutured_txt_FileParser)
