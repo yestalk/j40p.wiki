@@ -1,7 +1,7 @@
 #How to save efforts by half when composing/editing XML data file?
 + the answer is don't use standard XML syntax, use its **Concept** only .
 + the concept about : SAX parser, Event handling, Visitor Design Pattern .
-+ here is one full workable example:
++ ###here is one full workable example:
 	+ line start with *'/'* consider as **element_line/event** ;
 		+ element can have **Attributes(key/value pair)**
 		+ **element_Name** 
@@ -17,9 +17,9 @@
 		normal nesting would be 1 level below its parent
 ```
 			
-
-+ //comments is special kind of **TXT_data_line**
-+ other type of line consider as TXT data line,example:
++ 
+	+ //comments is special kind of **TXT_data_line**
+	+ other type of line consider as TXT data line,example:
 		
 			
 ```
@@ -31,10 +31,10 @@ text line 2
 ```
 		
 		
-
-+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
-+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
-	+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `j40p.tabform.impl.FileParser`
++ 
+	+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
+	+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
+		+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `j40p.tabform.impl.FileParser`
 			
 			
 #hence,with below reasoning , you saved half of the usual effort for XML composing task.
