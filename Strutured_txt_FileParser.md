@@ -1,7 +1,7 @@
 #How to save efforts by half when composing/editing XML data file?
 + the answer is don't use standard XML syntax, use its **Concept** only .
 + the concept about : SAX parser, Event handling, Visitor Design Pattern .
-###+ here is one full workable example:
++ here is one full workable example:
 	+ line start with *'/'* consider as **element_line/event** ;
 		+ element can have **Attributes(key/value pair)**
 		+ **element_Name** 
