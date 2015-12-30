@@ -7,7 +7,7 @@
 		+ **element_Name** 
 			+ which can be considered as a kind of special **Attribute**
 	+ line start with '//' consider as **comment_line/event** 
-		
+		+ //comments is special kind of **TXT_data_line** ,example:
 		
 ```
 //comments here
@@ -18,9 +18,7 @@
 ```
 			
 + 
-	+ 
-		+ //comments is special kind of **TXT_data_line**
-	+ other type of line consider as TXT data line,example:
+	+ other type of line consider as **TXT_data_line**,example:
 		
 			
 ```
