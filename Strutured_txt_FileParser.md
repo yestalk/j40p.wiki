@@ -9,7 +9,7 @@
 		+ line start with '//' consider as **comment_line/event** 
 		
 		
-...```
+```
 //comments here
 	everything below the **comment_line/event** also consider as **comment_line/event**
 	/noMatterWhat even if it is an **element_line/event** , still consider as **comment_line/event**
@@ -31,10 +31,10 @@ txt line 2
 ```
 		
 		
-+ .
-	+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
-	+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
-		+ events would dispathed by 'base.src.main.java.j40p.tabform.impl.FileParser'
+
+.+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
+.+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
+	+ events would dispathed by 'base.src.main.java.j40p.tabform.impl.FileParser'
 			
 			
 + #hence,with below reasoning , you saved half of the usual effort for xml composing task.
