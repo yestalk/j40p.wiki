@@ -63,6 +63,7 @@
 + hasBoth;
 + hasNone;
 
+
 	/ele1 <--hasBoth
 		txt1 <--hasSibling
 		//comments1 <--hasSibling
@@ -99,8 +100,8 @@
 
 
 
- *try to invoke method of FileParser
-   *public void parse(File f, TabFormHdl outerhdl);
++ try to invoke method of FileParser
+ 	+ `public void parse(File f, TabFormHdl outerhdl);`
 
  
 
