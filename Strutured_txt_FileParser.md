@@ -34,7 +34,7 @@ text line 2
 
 + implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
 + see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
-	+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `base.src.main.java.j40p.tabform.impl.FileParser`
+	+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `j40p.tabform.impl.FileParser`
 			
 			
 #hence,with below reasoning , you saved half of the usual effort for XML composing task.
