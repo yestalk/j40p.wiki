@@ -13,9 +13,11 @@
 		/noMatterWhat even if it is an **element_line/event** , still consider as **comment_line/event**
 				however , this line/event is 2 level(2 text-indent) below its parent, consider as **error_nesting**
 			normal nesting would be 1 level below its parent
-			
-	//comments is special kind of **TXT_data_line**
++ .		
+	+ .
+		+ //comments is special kind of **TXT_data_line**
 		+ other type of line consider as TXT data line,example:
+		
 	whatever txt here
 		/color black
 			//commenting about what is the usage of /color element 
@@ -28,16 +30,16 @@
 		+ events would dispathed by 'base.src.main.java.j40p.tabform.impl.FileParser'
 			
 			
-#hence,with below reasoning , you saved half of the usual effort for xml composing task.
-+ with out typing the open tag : \<tag1\> and the closing tag : \</tag1\>
-+ with out xml escape charactor , such as : &nbsp
-+ less easy to nest elements wrong
-	+ when doc is too big and complex, error extra indentation can happen, but the parser should stop work and tell you which line is indented wrong;
-+ original XML text block despite '\n' mark
-+ with the ability that **txt_line** can also have **element_line** as child, increasing the descriptive power, and have less "format mark syntax" to memorize.
++ #hence,with below reasoning , you saved half of the usual effort for xml composing task.
+	+ with out typing the open tag : \<tag1\> and the closing tag : \</tag1\>
+	+ with out xml escape charactor , such as : &nbsp
+	+ less easy to nest elements wrong
+		+ when doc is too big and complex, error extra indentation can happen, but the parser should stop work and tell you which line is indented wrong;
+	+ original XML text block despite '\n' mark
+	+ with the ability that **txt_line** can also have **element_line** as child, increasing the descriptive power, and have less "format mark syntax" to memorize.
 	
 	
-+ #its not just for me to be easy composing, every can do it this way:
++ #its not just for me to be easy , everyone can do it this way:
 	+ because i am not rich enough to hire people do such  Redundant/ repeative task for me, 
 	+ because there is no hope that some company hire as manager and assign me human resource to use and 'blame taker' to blame when thing goes bad.
 	
