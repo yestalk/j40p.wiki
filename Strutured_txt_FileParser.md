@@ -41,7 +41,7 @@ text line 2
 + with out xml escape charactor , such as : &nbsp
 + less easy to nest elements wrong
 	+ when doc is too big and complex, error extra indentation can happen, but the parser should stop work and tell you which line is indented wrong;
-+ original XML text block despite '\n' mark
++ don't like original XML text block which despite '\n' mark as paragraph delimiter, which must using \<p\>paragraph content\</P\> syntax
 + with the ability that **txt_line** can also have **element_line** as child, increasing the descriptive power, and have less "format mark syntax" to memorize.
 
 	
