@@ -23,21 +23,21 @@
 		
 			
 ```
-whatever txt here
+whatever text here
 	/color black
 		//commenting about what is the usage of /color element 
-txt line 2
-	/color red   <---- txt data line can have  'element_data_line/event' as child element.
+text line 2
+	/color red   <---- text data line can have  'element_data_line/event' as child element.
 ```
 		
 		
 + 
 	+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
 	+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
-		+ events would dispathed by 'base.src.main.java.j40p.tabform.impl.FileParser'
+		+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `base.src.main.java.j40p.tabform.impl.FileParser`
 			
 			
-+ #hence,with below reasoning , you saved half of the usual effort for xml composing task.
++ #hence,with below reasoning , you saved half of the usual effort for XML composing task.
 	+ with out typing the open tag : \<tag1\> and the closing tag : \</tag1\>
 	+ with out xml escape charactor , such as : &nbsp
 	+ less easy to nest elements wrong
@@ -51,7 +51,7 @@ txt line 2
 	+ because there is no hope that some company hire as manager and assign me human resource to use and 'blame taker' to blame when thing goes bad.
 	
 	
-#XML concept is good , and it is referred as "rediscovering of Lisp functionality", since i don't know a thing about Lisp any more, i means: XML concept is double good, worth for rediscovering;
+#XML concept is good , and it is referred as "rediscovering of Lisp expression/functionality", since i don't know a thing about Lisp any more, i means: XML concept is double good, worth for rediscovering;
 
  
 + however , XML standard txt format want to chasing two rabbit at same time
