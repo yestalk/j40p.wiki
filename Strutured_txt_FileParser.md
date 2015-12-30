@@ -57,7 +57,12 @@
 		+ if it is human readable, it must have a lot redundant charactors mean nothing to the message its about to describe , and not optimized for machine parsing
 		
 
-#StructuredTxtFile treat one document as a list of Event with different and Structure info attachment : hasChild;hasSibling;hasBoth;hasNone
+#StructuredTxtFile treat one document as a list of Event with different and Structure info attachment :
++ hasChild;
++ hasSibling;
++ hasBoth;
++ hasNone;
+
 	/ele1 <--hasBoth
 		txt1 <--hasSibling
 		//comments1 <--hasSibling
