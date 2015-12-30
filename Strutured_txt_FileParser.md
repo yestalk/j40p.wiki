@@ -17,9 +17,9 @@
 		normal nesting would be 1 level below its parent
 ```
 			
-
-..+ //comments is special kind of **TXT_data_line**
-..+ other type of line consider as TXT data line,example:
++ 
+	+ //comments is special kind of **TXT_data_line**
+	+ other type of line consider as TXT data line,example:
 		
 			
 ```
@@ -31,10 +31,10 @@ txt line 2
 ```
 		
 		
-
-.+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
-.+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
-	+ events would dispathed by 'base.src.main.java.j40p.tabform.impl.FileParser'
++ 
+	+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
+	+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
+		+ events would dispathed by 'base.src.main.java.j40p.tabform.impl.FileParser'
 			
 			
 + #hence,with below reasoning , you saved half of the usual effort for xml composing task.
