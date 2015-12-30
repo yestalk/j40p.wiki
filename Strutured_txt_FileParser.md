@@ -88,12 +88,22 @@ text line 2
 	+ a list of event, binary format, easy for machine to parse, not human readable .
 	+ not try to cash 2 rabbit at the same time .
 		+ smart people just don't like this , it is underestimate his/her capacity or social status .
+		+ plus such method is so wild and outlawed and not standard, rich smart people rather pay other to do the job standard way in oder to be a reasonable gentle men.
 	+ i just one of the "desperate working for food people" that want legitimate short cuts badly , such short cut called "use my limited brain" i guess.
 	
 	
 + a lot company count "invention" to make job easier as disobey & uncooperative &  against professional ethics
 	+ however using company's resource (or even public resource if it is a listed company) to fight the personal ego fight is totally ethical if you can gather the muscle whom interview by you, and fight it smart and subtle .
 	+ aren't such smartness used for the most justified way? after all, no one is hero on the street, protecting oneself's best interest by all mean consider as make the world better place isn't it ? cause "nobody is hero and everybody opinion counts",  as part of the world , yourself better equals world better a little bit. --- totally make sense.
+	
+	
+#And for the final debate about standard or not, i am indeed not W3C itself, and i have not intention to against W3C anyhow for their Concept.
++ i only ask, for the general system developing practice, do commonly use XML for the outer most layer(xml config file,cross organization resource integration standard messages) or for the inner most logic programming layer(business logic, speed sensitive application )?
++ if it is for the outer most, what harmful compatibility issue can it cause when switch a couple of confige file to StructuredTxtFile format? 
++ if you as a programmer like to programming in config file , such as "spring xml config file" "ant build xml" " Hibernate ORM mapping xml" rather than programming in IDE using actual programming language . please receiving my respectful salute , you train yourself well.
++ if you as a programmer insist that xml as Standard with should use anywhere event in the innermost of a software system, and at least no one can accuse you by "not standard" , you are a nuts to me , that's all , live along and prosper , my ball nuts crashing friend!
++ if you just want to  insist that i am wrong anyway by choose "outer most", well , i rest.
+
 	
 #format full example:
 ```
