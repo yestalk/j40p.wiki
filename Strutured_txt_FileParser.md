@@ -9,21 +9,21 @@
 		+ line start with '//' consider as **comment_line/event** 
 		
 		
-...```//comments here
+...```
+//comments here
 	everything below the **comment_line/event** also consider as **comment_line/event**
 	/noMatterWhat even if it is an **element_line/event** , still consider as **comment_line/event**
 			however , this line/event is 2 level(2 text-indent) below its parent, consider as **error_nesting**
 		normal nesting would be 1 level below its parent
 ```
 			
-			
-+ .		
-	+ .
-		+ //comments is special kind of **TXT_data_line**
-		+ other type of line consider as TXT data line,example:
+
+..+ //comments is special kind of **TXT_data_line**
+..+ other type of line consider as TXT data line,example:
 		
 			
-```whatever txt here
+```
+whatever txt here
 	/color black
 		//commenting about what is the usage of /color element 
 txt line 2
@@ -71,7 +71,8 @@ txt line 2
 + hasNone;
 
 
-```/ele1 <--hasBoth
+```
+/ele1 <--hasBoth
 	txt1 <--hasSibling
 	//comments1 <--hasSibling
 	txt2 <--hasSibling
@@ -95,7 +96,8 @@ txt line 2
 	+ aren't such smartness used for the most justified way? after all, no one is hero on the street, protecting oneself's best interest by all mean consider as make the world better place isn't it ? cause "nobody is hero and everybody opinion counts",  as part of the world , yourself better equals world better a little bit. --- totally make sense.
 	
 #format full example:
-```/Person isAlive=true isActive=flase gender=male
+```
+/Person isAlive=true isActive=flase gender=male
 	// basic infomation for a person instance.
 	/PeopleLinkage
 		/PersonID x10911
