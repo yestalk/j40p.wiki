@@ -64,6 +64,7 @@
 + hasNone;
 
 
+
 	/ele1 <--hasBoth
 		txt1 <--hasSibling
 		//comments1 <--hasSibling
@@ -72,6 +73,7 @@
 	/ele3 <--hasSibling
 	/ele4 <--hasChild
 		/ele5 <--hasNone
+		
 
 + hence StructuredTxtFile have at least 2 way to record the doc content . 
 	+ plain txt(with Indentation) .
