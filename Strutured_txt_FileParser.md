@@ -8,21 +8,28 @@
 				+ which can be considered as a kind of special **Attribute**
 		+ line start with '//' consider as **comment_line/event** 
 		
-	//comments here
-		everything below the **comment_line/event** also consider as **comment_line/event**
-		/noMatterWhat even if it is an **element_line/event** , still consider as **comment_line/event**
-				however , this line/event is 2 level(2 text-indent) below its parent, consider as **error_nesting**
-			normal nesting would be 1 level below its parent
+		
+...```//comments here
+	everything below the **comment_line/event** also consider as **comment_line/event**
+	/noMatterWhat even if it is an **element_line/event** , still consider as **comment_line/event**
+			however , this line/event is 2 level(2 text-indent) below its parent, consider as **error_nesting**
+		normal nesting would be 1 level below its parent
+```
+			
+			
 + .		
 	+ .
 		+ //comments is special kind of **TXT_data_line**
 		+ other type of line consider as TXT data line,example:
 		
-	whatever txt here
-		/color black
-			//commenting about what is the usage of /color element 
-	txt line 2
-		/color red   <---- txt data line can have  'element_data_line/event' as child element.
+			
+```whatever txt here
+	/color black
+		//commenting about what is the usage of /color element 
+txt line 2
+	/color red   <---- txt data line can have  'element_data_line/event' as child element.
+```
+		
 		
 + .
 	+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
@@ -64,15 +71,15 @@
 + hasNone;
 
 
-
-	/ele1 <--hasBoth
-		txt1 <--hasSibling
-		//comments1 <--hasSibling
-		txt2 <--hasSibling
-		/ele2 <--hasNone
-	/ele3 <--hasSibling
-	/ele4 <--hasChild
-		/ele5 <--hasNone
+```/ele1 <--hasBoth
+	txt1 <--hasSibling
+	//comments1 <--hasSibling
+	txt2 <--hasSibling
+	/ele2 <--hasNone
+/ele3 <--hasSibling
+/ele4 <--hasChild
+	/ele5 <--hasNone
+```
 		
 
 + hence StructuredTxtFile have at least 2 way to record the doc content . 
@@ -88,16 +95,16 @@
 	+ aren't such smartness used for the most justified way? after all, no one is hero on the street, protecting oneself's best interest by all mean consider as make the world better place isn't it ? cause "nobody is hero and everybody opinion counts",  as part of the world , yourself better equals world better a little bit. --- totally make sense.
 	
 #format full example:
-	/Person isAlive=true isActive=flase gender=male
-		// basic infomation for a person instance.
-		/PeopleLinkage
-			/PersonID x10911
-			/PersonID x10977
-			/PersonID x1677u
-		/description
-			this person is a fake person which serve the sole purpose of demonstrating the file format.
-				/color red   <---- txt data line can have  'element data line' as child element. 
-
+```/Person isAlive=true isActive=flase gender=male
+	// basic infomation for a person instance.
+	/PeopleLinkage
+		/PersonID x10911
+		/PersonID x10977
+		/PersonID x1677u
+	/description
+		this person is a fake person which serve the sole purpose of demonstrating the file format.
+			/color red   <---- txt data line can have  'element data line' as child element. 
+```
 
 
 
