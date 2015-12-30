@@ -1,1 +1,1 @@
-[how to use 'base.src.main.java.j40p.tabform.impl.FileParser'](howto_Strutured_txt-FileParser)
+[##How to save effort by half when composing/editing XML data file?](Strutured_txt_FileParser)
