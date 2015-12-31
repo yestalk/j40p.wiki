@@ -2,8 +2,9 @@
 + the answer is don't use standard XML syntax, use its **Concept** only .
 + the concept about : SAX parser, Event handling, Visitor Design Pattern .
 + here is one full workable example:
-	+ line start with *'/'* consider as **element_line/event** ;
-		+ element can have **Attributes(key/value pair)**
+	+ using linefeed and indentation character(0 or more) to tell the nesting structure ;
+	+ line start with *'/'* consider as **element_line/event** , element can have:
+		+ **Attributes(key/value pair)**
 		+ **element_Name** 
 			+ which can be considered as a kind of special **Attribute**
 	+ line start with '//' consider as **comment_line/event** 
@@ -32,11 +33,15 @@ text line 2
 		
 + 
 	+ implement the interface `j40p.tabform.iface.TabFormHdl` to visit a document
-	+ see data document as a Set of Event with different types : Element, Text, Comments(can be asked for ignoring/filtered out)
-		+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `j40p.tabform.impl.FileParser`
+	+ perceiving data document as **a_Set_of_Events** with different types : 
+		+ Element event
+		+ Text/rawData event
+		+ Comments(can be asked for ignoring/filtered out)
+			+ by implementing this method : `boolean iscommentsIgnore();`
+	+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `j40p.tabform.impl.FileParser`
 			
 			
-#hence,with below reasoning , you saved half of the usual effort for XML composing task.
+#hence , with below reasoning , you can save half of the usual effort for XML composing task.
 + with out typing the open tag : \<tag1\> and the closing tag : \</tag1\>
 + with out xml escape charactor , such as : &nbsp
 + less easy to nest elements wrong
@@ -50,7 +55,7 @@ text line 2
 + because there is no hope that some company hire as manager and assign me human resource to use and 'blame taker' to blame when thing goes bad.
 
 	
-#XML concept is good , and it is referred as "rediscovering of Lisp expression/functionality", since i don't know a thing about Lisp any more, i means: XML concept is double good, worth for rediscovering;
+#XML concept is good , and it is referred as "rediscovering of Lisp expression style", since i don't know a thing about Lisp any more, i means: XML concept is double good, worth for rediscovering;
 
  
 + however , XML standard txt format want to chasing two rabbit at same time
