@@ -41,7 +41,7 @@ text line 2
 	+ events would be dispatched by `j40p.tabform.impl.TFProcessor` and `j40p.tabform.impl.FileParser`
 			
 			
-#hence , with below reasoning , you can save half of the usual effort for XML composing task.
+##hence , with below reasoning , you can save half of the usual effort for XML composing task.
 + with out typing the open tag : \<tag1\> and the closing tag : \</tag1\>
 + with out xml escape charactor , such as : &nbsp
 + less easy to nest elements wrong
@@ -50,7 +50,7 @@ text line 2
 + with the ability that **txt_line** can also have **element_line** as child, increasing the descriptive power, and have less "format mark syntax" to memorize.
 
 	
-#its not just for me to be easy , everyone can do it this way:
+##its not just for me to be easy , everyone can do it this way:
 + because i am not rich enough to hire people do such  Redundant/ repetitive task for me, 
 + because there is no hope that some company hire as manager and assign me human resource to use and 'blame taker' to blame when thing goes bad.
 
@@ -68,7 +68,7 @@ text line 2
 		+ if it is human readable, it must have a lot redundant charactors mean nothing to the message its about to describe , and not optimized for machine parsing
 		
 
-#StructuredTxtFile treat one document as a list of Event with different and Structure info attachment :
+##StructuredTxtFile treat one document as a list of Event with different and Structure info attachment :
 + hasChild;
 + hasSibling;
 + hasBoth;
@@ -101,7 +101,7 @@ text line 2
 	+ aren't such smartness used for the most justified way? after all, no one is hero on the street, protecting oneself's best interest by all mean consider as make the world better place isn't it ? cause "nobody is hero and everybody opinion counts",  as part of the world , yourself better equals world better a little bit. --- totally make sense.
 	
 	
-#And for the final debate about standard or not, i am indeed not W3C itself, and i have not intention to against W3C anyhow for their Concept.
+##And for the final debate about standard or not, i am indeed not W3C itself, and i have not intention to against W3C anyhow for their Concept.
 + i only ask, for the general system developing practice, do commonly use XML for the outer most layer(xml config file,cross organization resource integration standard messages) or for the inner most logic programming layer(business logic, speed sensitive application )?
 + if it is for the outer most, what harmful compatibility issue can it cause when switch a couple of confige file to StructuredTxtFile format? 
 + if you as a programmer like to programming in config file , such as "spring xml config file" "ant build xml" " Hibernate ORM mapping xml" rather than programming in IDE using actual programming language . please receiving my respectful salute , you train yourself well.
@@ -109,7 +109,7 @@ text line 2
 + if you just want to  insist that i am wrong anyway by choose "outer most", well , i rest.
 
 	
-#format full example:
+##format full example:
 ```
 /Person isAlive=true isActive=flase gender=male
 	// basic infomation for a person instance.
