@@ -38,7 +38,10 @@
 	+ if you don't decide to using WSDL+SOAP , such meta service information described in Java interface can generate other message instance for both side communication
 		+ for example : json
 + design once , export anywhere
-+ eliminate any human factor/ special case in 2 party communicate on one determined uniform protocol.
++ eliminate any human factor, provide one determined uniform protocol.
+	+ special case in 2 party communicate.
+	+ private agreement between 2 or more involved programmer in progress of development 
+		+ means you can not know/deduce it from definition , Service API interface is poorly designed , implementation do more/less than it premised.
 + please refer to [**from Xserver/Xprotocal to Browser/Server structured system to near future**](SAAS)
 
 		
