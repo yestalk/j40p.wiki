@@ -42,6 +42,6 @@
 	+ special case in 2 party communicate.
 	+ private agreement between 2 or more involved programmer in progress of development 
 		+ means you can not know/deduce it from definition , Service API interface is poorly designed , implementation do more/less than it premised.
-+ please refer to [**from Xserver/Xprotocal to Browser/Server structured system to near future**](SAAS)
++ please refer to [**from Xserver/Xprotocal to Browser/Server structured system to near future**](SOA_SaaS)
 
 		
