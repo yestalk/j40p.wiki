@@ -13,24 +13,24 @@
 + with DBean , you can design a set of outer most Service API with out a single concrete code written.
 	+ in such way , you focused on design, and think  in both User term and implementation term with organized cleared methodology.
 	+ stable service API design support utilized "divide and conquer strategy", hence the front end(code using such service) and back end(code implementing such service) can work in parallel.
-		+ working in parallel in uncoupling manner  is a great boost in developing speed.
+		+ working in parallel with uncoupling manner is a great boost in developing speed.
 
-+ even in implementation stage, you can postpone sub system implementation using interface design, with out cut your current thought progression.
-	+ such method require high experience, cause bad API design coast execution/respond speed without reasonable advantage in below way:
++ even in implementation stage, you can postpone sub system implementation using interface design, without disturbing your current thought progression.
+	+ such method require high experience, cause bad API design cost execution/respond speed without reasonable advantage gain in below way:
 		+ code re-usability
 		+ modularization
-			extensibility
+			+ extensibility
 		+ runtime flexibility
 		+ centralized logic
 		+ centralized resource management
 		
 ###what is DBean?
-+ DBean in implementation term , is a Minimal Perfect Hash Table
-+ DBean is API Design term is a interface/Type with predefined property just like the JOPO
-	+ and that why DBean can combine with Java interface to design the outer most Service
++ DBean in implementation term , it is a Minimal Perfect Hash Table
++ DBean in API Design term is a interface/Type with predefined property just like the JOPO
+	+ and that is why DBean can combine with Java interface to design the outer most Service API
 
 
-###why so many DBean is needed?
+###why so many DBeans is needed?
 + rich determined type system --- we call it service
 	+ it is a schema/protocol describe how 2 party exchange information in how many factor
 	+ it also help GUI building, it is a clue for each DBean Type at least map to a view/control
