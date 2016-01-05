@@ -2,7 +2,7 @@
 + the answer is don't use standard XML syntax, use its **Concept** only .
 + the concept about : SAX parser, Event handling, Visitor Design Pattern .
 + here is one full workable example:
-	+ using linefeed and indentation character(0 or more) to tell the nesting structure ;
+	+ using line_feed and indentation character(0 or more) to tell the nesting structure ;
 	+ line start with *'/'* consider as **element_line/event** , element can have:
 		+ **Attributes(key/value pair)**
 		+ **element_Name** 
@@ -96,7 +96,7 @@ text line 2
 	+ i just one of the "desperate working for food people" that want legitimate short cuts badly , such short cut called "use my limited brain" i guess.
 	
 	
-+ a lot company count "invention" to make job easier as disobey & uncooperative &  against professional ethics
++ a lot company count "invention" to make job easier as disobey & uncooperative & against professional ethics
 	+ however using company's resource (or even public resource if it is a listed company) to fight the personal ego fight is totally ethical if you can gather the muscle whom interview by you, and fight it smart and subtle .
 	+ aren't such smartness used for the most justified way? after all, no one is hero on the street, protecting oneself's best interest by all mean consider as make the world better place isn't it ? cause "nobody is hero and everybody opinion counts",  as part of the world , yourself better equals world better a little bit. --- totally make sense.
 	
@@ -105,14 +105,15 @@ text line 2
 + i only ask, for the general system developing practice, do commonly use XML for the outer most layer(xml config file,cross organization resource integration standard messages) or for the inner most logic programming layer(business logic, speed sensitive application )?
 + if it is for the outer most, what harmful compatibility issue can it cause when switch a couple of confige file to StructuredTxtFile format? 
 + if you as a programmer like to programming in config file , such as "spring xml config file" "ant build xml" " Hibernate ORM mapping xml" rather than programming in IDE using actual programming language . please receiving my respectful salute , you train yourself well.
+	+ actually , it would help you programming in config file , if you evaluate the situations seriously , after all it reduce half of unnecessary typing , plus you need a nice text file editor such as **sublime** to let this work,  it help you feed the indent character automatically .
 + if you as a programmer insist that xml as Standard with should use anywhere event in the innermost of a software system, and at least no one can accuse you by "not standard" , you are a nuts to me , that's all , live along and prosper , my ball nuts crashing friend!
 + if you just want to  insist that i am wrong anyway by choose "outer most", well , i rest.
 
 	
 ###format full example:
 ```
-/Person isAlive=true isActive=flase gender=male
-	// basic infomation for a person instance.
+/Person isAlive=true isActive=false gender=male
+	// basic information for a person instance.
 	/PeopleLinkage
 		/PersonID x10911
 		/PersonID x10977
