@@ -39,6 +39,6 @@
 		+ for example : json
 + design once , export anywhere
 + eliminate any human factor/ special case in 2 party communicate on one determined uniform protocol.
-+ please refer to  ####[from Xserver/Xprotocal to Browser/Server structured system to near future](SAAS)
++ please refer to [**from Xserver/Xprotocal to Browser/Server structured system to near future**](SAAS)
 
 		
