@@ -35,7 +35,7 @@
 	+ it is a schema/protocol describe how 2 party exchange information in how many factor
 	+ it also help GUI building, it is a clue for each DBean Type at least map to a view/control
 + in general , such API design once done, it can map to WSDL very well, and both programmer and designer don't need to know WSDL details
-	+ if you don't decide to using WSDL+SOAP , such meta service information described in Java interface can generate other message instance for both side communication
+	+ if you don't decide to using WSDL+SOAP , such meta service information described in Java interface can generate other message instance for 2 party communication.
 		+ for example : json
 + design once , export anywhere
 + eliminate any human factor, provide one determined uniform protocol.
